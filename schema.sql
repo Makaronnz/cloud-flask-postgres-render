@@ -7,7 +7,7 @@ CREATE TABLE IF NOT EXISTS tasks (
 );
 
 INSERT INTO tasks (title) VALUES
-    ('Database initialized from VS Code'),
+    ('Database initialized with schema.sql'),
     ('Deployed with GitHub Actions + GHCR + Render');
 
 SELECT * FROM tasks;
